@@ -1,0 +1,27 @@
+body {
+  text-align: center;
+  font-family: sans-serif;
+  width: 250px;
+}
+
+#helpButton {
+  background-color: #e63946;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 20px;
+  padding: 20px 30px;
+  margin-top: 20px;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+#helpButton:hover {
+  background-color: #d62828;
+}
+
+p {
+  font-size: 12px;
+  margin-top: 15px;
+  color: #555;
+}
